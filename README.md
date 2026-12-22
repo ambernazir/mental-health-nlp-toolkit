@@ -14,13 +14,19 @@ _Status: Phase 1. Data pipeline, exploratory analysis and a TF-IDF baseline are 
 
 ## Motivation
 
-_To be written: why NLP for mental-health text matters, and which research questions this project addresses._
+People often describe what they're going through in their own words on online forums, long before or instead of seeking clinical help. Natural language processing can help researchers study these accounts at scale: which life circumstances people link to their distress, and how those themes change over time, for example across the COVID-19 pandemic. Doing this responsibly needs careful methods. Labelled data is scarce, labels are subjective, and models easily pick up shortcuts instead of meaning. This project treats mental-health text as a research problem to understand, not a tool for judging individuals.
+
+Research questions
+
+1. Root-cause classification: How well can the root cause a person describes (drugs and alcohol, early life, personality, or trauma and stress) be identified from a post, given only ~800 labelled examples?
+2. Learning from unlabelled data: Can ~1.5 million unlabelled posts improve over a TF-IDF baseline, through pre-trained or domain-adapted language models?
+3. Shortcuts and confounds: Do models learn the content of a post, or proxies such as which subreddit it came from?
+4. Robustness over time: Does performance hold across 2020–2022, as topics and language shift during the pandemic?
+5. Interpretability and errors: Where do models fail, and do the errors reflect genuinely overlapping causes (for example, trauma rooted in early life)?
 
 ## Dataset
 
-**Reddit Mental Health Dataset (RMHD)**: posts from five subreddits (r/Anxiety, r/depression,
-r/lonely, r/mentalhealth, r/SuicideWatch) collected during the COVID-19 pandemic, plus a
-manually annotated subset.
+**Reddit Mental Health Dataset (RMHD)**: posts from five subreddits (r/Anxiety, r/depression, r/lonely, r/mentalhealth, r/SuicideWatch) collected during the COVID-19 pandemic, plus a manually annotated subset.
 
 | Part | Size | Used for |
 |------|------|----------|
