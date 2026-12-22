@@ -1,0 +1,49 @@
+# --- Data (never commit raw or processed data) ---
+data/*
+!data/.gitkeep
+reddit-mental-health-dataset/
+*.csv
+*.tsv
+*.jsonl
+*.parquet
+*.zip
+
+# --- Model weights & checkpoints ---
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+*.onnx
+checkpoints/
+**/checkpoint-*/
+models_store/
+wandb/
+mlruns/
+
+# --- Virtual environments ---
+.venv/
+venv/
+env/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# --- Secrets (Kaggle tokens must live in ~/.kaggle/, never in the repo) ---
+.env
+kaggle.json
+**/kaggle.json
+access_token
+.kaggle/
+
+# --- OS / editors ---
+.DS_Store
+.vscode/
+.idea/

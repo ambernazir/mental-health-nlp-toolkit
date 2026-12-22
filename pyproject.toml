@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mental-health-nlp-toolkit"
+version = "0.1.0"
+description = "NLP toolkit for research on mental-health-related text (not a diagnostic tool)."
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{ name = "Umber Nazir" }]
+license = "MIT"
+dependencies = [
+    "numpy",
+    "pandas",
+    "scikit-learn",
+    "matplotlib",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+    "ruff",
+]
+data = [
+    "kaggle>=1.7",
+]
+notebooks = [
+    "jupyter",
+    "ipykernel",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]

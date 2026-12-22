@@ -1,0 +1,47 @@
+{
+  "model": "tfidf_logreg",
+  "n_samples": 798,
+  "n_splits": 5,
+  "seed": 42,
+  "macro_f1_mean": 0.6155416618391202,
+  "macro_f1_std": 0.041131845609785424,
+  "macro_f1_per_fold": [
+    0.6192,
+    0.6503,
+    0.5441,
+    0.6038,
+    0.6603
+  ],
+  "per_class_f1": {
+    "Drug and Alcohol": 0.7194,
+    "Early Life": 0.6729,
+    "Personality": 0.5596,
+    "Trauma and Stress": 0.5096
+  },
+  "per_class_support": {
+    "Drug and Alcohol": 200,
+    "Early Life": 200,
+    "Personality": 200,
+    "Trauma and Stress": 198
+  },
+  "accuracy_pooled": 0.6178,
+  "config": {
+    "seed": 42,
+    "n_splits": 5,
+    "tfidf": {
+      "ngram_range": [
+        1,
+        2
+      ],
+      "min_df": 2,
+      "max_df": 0.9,
+      "sublinear_tf": true,
+      "max_features": 20000
+    },
+    "logreg": {
+      "C": 1.0,
+      "class_weight": "balanced",
+      "max_iter": 2000
+    }
+  }
+}

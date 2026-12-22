@@ -1,0 +1,15 @@
+# TF-IDF + logistic regression baseline on the labelled RMHD subset.
+seed = 42
+n_splits = 5
+
+[tfidf]
+ngram_range = [1, 2]
+min_df = 2
+max_df = 0.9
+sublinear_tf = true
+max_features = 20000
+
+[logreg]
+C = 1.0
+class_weight = "balanced"
+max_iter = 2000
